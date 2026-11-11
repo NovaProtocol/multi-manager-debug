@@ -16,7 +16,8 @@ process, and does not need a companion service.
 ```
 
 The command is RCON-only. A player invoking it is refused; use the server console or an
-external RCON client.
+external RCON client. The internal `multi-manager-debug-call` command is the manager RPC
+bridge; it is not an operator-facing command.
 
 ## Probe operations
 
